@@ -1,0 +1,74 @@
+/* PAGE */
+.attendance-container {
+  padding: 20px;
+}
+
+/* TITLE */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.table-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+thead {
+  background: #f1f5f9;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ROW */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+/* HOVER */
+tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* PERCENTAGE BADGE */
+.percentage {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+/* 🔥 LOW ATTENDANCE */
+tbody tr td:last-child:contains("0") {
+  color: red;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+}

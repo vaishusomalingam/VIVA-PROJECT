@@ -1,0 +1,93 @@
+/* MAIN WRAPPER */
+.parent-container {
+  display: flex;
+  height: 100vh;
+  background: #f1f5f9;
+}
+
+/* SIDEBAR */
+.parent-sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+  padding: 15px 10px;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.2);
+}
+
+/* PROFILE */
+.parent-sidebar img {
+  border: 3px solid rgba(255,255,255,0.3);
+  margin-bottom: 8px;
+}
+
+.parent-sidebar h3 {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.parent-sidebar p {
+  font-size: 11px;
+  color: #cbd5f5;
+}
+
+/* TITLE */
+.parent-sidebar h2 {
+  font-size: 16px;
+  margin: 15px 10px;
+  color: #94a3b8;
+}
+
+/* NAV LINKS */
+.parent-sidebar a {
+  display: block;
+  padding: 10px 12px;
+  margin: 5px 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+/* HOVER */
+.parent-sidebar a:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* ACTIVE LINK */
+.parent-sidebar a.active {
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  color: white;
+  font-weight: 600;
+}
+
+/* LOGOUT BUTTON */
+.parent-sidebar button {
+  margin-top: auto;
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.parent-sidebar button:hover {
+  background: #dc2626;
+}
+
+/* CONTENT AREA */
+.parent-content {
+  margin-left: 240px;
+  padding: 20px;
+  width: 100%;
+  height: 100vh;
+  overflow-y: auto;
+}

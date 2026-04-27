@@ -1,0 +1,91 @@
+/* PAGE */
+.teacher-dashboard {
+  padding: 20px;
+}
+
+/* TITLE */
+.page-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* GRID */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.dashboard-card {
+  padding: 25px;
+  border-radius: 16px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* HOVER */
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* TOP (ICON + TITLE) */
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-icon {
+  font-size: 22px;
+  opacity: 0.9;
+}
+
+/* TITLE */
+.dashboard-card h3 {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* NUMBER */
+.dashboard-card p {
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+/* COLORS */
+.dashboard-card.blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.dashboard-card.green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.dashboard-card.purple {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+/* DECORATION */
+.dashboard-card::after {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .dashboard-card p {
+    font-size: 26px;
+  }
+}

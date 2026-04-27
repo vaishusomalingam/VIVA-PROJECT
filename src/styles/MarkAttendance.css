@@ -1,0 +1,38 @@
+.manual-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.student-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding: 10px;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+.present-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+}
+
+.absent-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+}
+
+.save-btn {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+}

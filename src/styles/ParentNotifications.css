@@ -1,0 +1,107 @@
+/* PAGE */
+.notifications-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f8fafc;
+}
+
+/* TITLE */
+.notifications-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+/* GRID */
+.notifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.notification-card {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* HOVER */
+.notification-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* TOP */
+.card-top {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+/* DOT */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #6366f1;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+/* MESSAGE */
+.notification-message {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ACTIONS */
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* BUTTON BASE */
+.btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* YES */
+.btn.yes {
+  background: #22c55e;
+  color: white;
+}
+
+.btn.yes:hover {
+  background: #16a34a;
+}
+
+/* NO */
+.btn.no {
+  background: #ef4444;
+  color: white;
+}
+
+.btn.no:hover {
+  background: #dc2626;
+}
+
+/* EMPTY */
+.no-data {
+  text-align: center;
+  margin-top: 40px;
+  color: #6b7280;
+}

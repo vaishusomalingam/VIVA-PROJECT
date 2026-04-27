@@ -1,0 +1,101 @@
+/* PAGE LAYOUT */
+.pta-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+
+  padding: 25px;
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+/* LEFT + RIGHT CARD */
+.pta-left,
+.pta-right {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+/* TITLES */
+.pta-left h2,
+.pta-right h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* INPUTS */
+.pta-left select,
+.pta-left textarea {
+  width: 100%;
+  margin-bottom: 15px;
+
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+
+  font-size: 14px;
+}
+
+/* TEXTAREA HEIGHT */
+.pta-left textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* BUTTON */
+.pta-left button {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pta-left button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(99,102,241,0.3);
+}
+
+/* RESPONSE CARD */
+.response-card {
+  background: #f3f4f6;
+  padding: 15px;
+  border-radius: 10px;
+
+  margin-bottom: 10px;
+}
+
+/* EMAIL */
+.response-card .email {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* MESSAGE */
+.response-card .msg {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* EMPTY TEXT */
+.empty {
+  color: #6b7280;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .pta-page {
+    grid-template-columns: 1fr;
+  }
+}
